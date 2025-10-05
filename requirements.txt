@@ -1,5 +1,6 @@
 # For building the web application and serving it in production
 flask==3.0.0
+flask-cors==4.0.0
 gunicorn==21.2.0
 
 # For data manipulation and machine learning
@@ -9,3 +10,7 @@ numpy==1.26.2
 
 # For making HTTP requests to the Open Library API
 requests==2.31.0
+
+
+
+
